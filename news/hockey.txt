@@ -4,6 +4,13 @@
 # Optional: FROM / UNTIL (game version like 1.4.0), EXPIRES (2026-12-31), BUTTON: LABEL | https://link
 # Only letters, numbers and ! " # $ % & + , - . / : ? ' work. {Braces} make words gold.
 
+ID: 2026-12-survey-1
+TITLE: HELP SHAPE THE GAME
+BUTTON: 1-MIN SURVEY | https://docs.google.com/forms/d/e/1FAIpQLSe2DDd5gcAnvEkBmHHKuMAniyVAbBTn-7Q616U1AcCbfsy89g/viewform
+EXPIRES: 2027-02-28
+
+WE'RE ONE SMALL STUDIO, AND YOUR IDEAS DECIDE WHAT WE BUILD NEXT. {CUSTOM SCHEDULES}, {TEAM LOGOS} AND {WATCH ANY GAME} ALL CAME FROM PLAYERS. TELL US WHAT'S NEXT: {4 QUICK QUESTIONS}.
+===
 ID: 2026-12-hockey-1-4
 TITLE: WATCH ANY GAME
 FROM: 1.4.0
