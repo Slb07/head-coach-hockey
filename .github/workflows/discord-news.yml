@@ -1,0 +1,18 @@
+name: Post news to Discord
+on:
+  push:
+    branches: [main, master]
+    paths: ["news/hockey.txt"]
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 .github/scripts/post_news.py
+        env:
+          NEWS_FILE: news/hockey.txt
+          GAME_NAME: Head Coach Hockey
+          BEFORE: ${{ github.event.before }}
+          DISCORD_NEWS_WEBHOOK: ${{ secrets.DISCORD_NEWS_WEBHOOK }}

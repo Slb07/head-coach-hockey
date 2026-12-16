@@ -1,4 +1,5 @@
 # HEAD COACH HOCKEY - NEWS FROM THE STUDIO
+# A NEW ID is also posted to the Discord #announcements channel automatically (GitHub Action, 2026-12-16).
 # Newest item first. Items are split by a line of ===
 # ID is required: a new ID = players see it once. Keep the words short (about 4-5 lines).
 # Optional: FROM / UNTIL (game version like 1.4.0), EXPIRES (2026-12-31), BUTTON: LABEL | https://link
