@@ -4,6 +4,13 @@
 # Optional: FROM / UNTIL (game version like 1.4.0), EXPIRES (2026-12-31), BUTTON: LABEL | https://link
 # Only letters, numbers and ! " # $ % & + , - . / : ? ' work. {Braces} make words gold.
 
+ID: 2026-12-hockey-discord
+TITLE: JOIN US ON DISCORD
+BUTTON: JOIN THE DISCORD | https://discord.gg/2fMq4qNnuh
+EXPIRES: 2027-06-30
+
+WE HAVE A {DISCORD} NOW! {SHARE YOUR LEAGUE CODES}, REPORT BUGS, ASK FOR FEATURES AND TALK WITH THE DEV. ONE SERVER FOR EVERY HEAD COACH GAME: HOCKEY, FOOTBALL, BASKETBALL AND MORE.
+===
 ID: 2026-12-testers
 TITLE: BE A HEAD COACH TESTER
 BUTTON: JOIN THE TESTERS | https://slb07.github.io/testers/
